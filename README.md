@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Kirtika Singh - Data Analyst | AI & ML Learner | Web Developer"/>
+<img src="./assets/header.svg" width="100%" alt="Kirtika Singh - Data Analyst | Web Developer"/>
 
 </div>
 
@@ -8,7 +8,7 @@
 
 <div align="center">
 
-📊 **Building with Data** &nbsp; • &nbsp; 🌐 **Building for the Web** &nbsp; • &nbsp; 🤖 **Learning AI & ML**
+📊 **Building with Data** &nbsp; • &nbsp; 🌐 **Building for the Web** &nbsp;
 
 </div>
 
@@ -66,7 +66,7 @@
 </p>
 
 ---
-
+<!-- 
 ## 🤖 Learning AI & ML
 
 I'm currently learning and exploring the fundamentals of **Artificial Intelligence and Machine Learning**.
@@ -84,7 +84,7 @@ I'm currently learning and exploring the fundamentals of **Artificial Intelligen
 > 🌱 Learning step by step through concepts, experimentation and practical projects.
 
 ---
-
+-->
 # 🚀 Featured Projects
 
 ## 📊 Data Analytics Projects
@@ -247,7 +247,7 @@ A team-based web development project providing **fitness** content.
 
 📈 Building practical **Power BI dashboards and analytics projects**
 
-🤖 Learning and exploring **AI & ML concepts**
+<!--- 🤖 Learning and exploring **AI & ML concepts** -->
 
 🌐 Continuing to improve my **Web Development** skills
 
