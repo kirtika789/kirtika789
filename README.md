@@ -265,13 +265,7 @@ A team-based web development project providing **fitness** content.
 
 </div>
 
-<br>
 
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kirtika789&theme=github-compact&hide_border=true&area=true" width="95%"/>
-
-</div>
 
 ---
 
